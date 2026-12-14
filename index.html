@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasneem Raza | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">TASNEEM<span>.DEV</span></div>
+    <nav>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="badge">Technical Consultant • UAV Systems & Full-Stack Engineer</p>
+    <h1>Hi, I'm <span>Tasneem Raza</span></h1>
+    <p class="subtitle">B.Tech in Electronics & Communication Engineering. Specializing in QGroundControl customization, ROS 2/PX4 autonomy, computer vision, and responsive web applications.</p>
+    <div class="cta">
+      <a href="#projects" class="btn primary">Explore Projects</a>
+      <a href="https://github.com/tasneemtp7445" target="_blank" class="btn outline">GitHub Profile</a>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>UAV & Robotics</h3><p>QGroundControl (QGC), PX4, ROS 2, GPS-Denied Navigation, Companion Computers</p></div>
+      <div class="card"><h3>Languages & Frameworks</h3><p>C, C++, Python, Java, Qt 6 / QML, HTML5, CSS3, JavaScript, Node.js</p></div>
+      <div class="card"><h3>AI & Computer Vision</h3><p>OpenCV, Stereo Vision, YOLO, PyTorch, NVIDIA Jetson Orin</p></div>
+      <div class="card"><h3>Databases & Tools</h3><p>MySQL, Supabase, Git, GitHub, CMake, Linux, MATLAB, KiCad</p></div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Featured Projects</h2>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="uav">UAV / C++</button>
+      <button class="filter-btn" data-filter="web">Web Dev</button>
+    </div>
+    <div class="grid" id="projectGrid">
+      <div class="card project" data-cat="uav"><h3>IndiFlo GroundControl</h3><p>Customized QGroundControl GCS built with C++, Qt, and QML for Linux, Windows, and Android.</p></div>
+      <div class="card project" data-cat="web"><h3>Blood Bank Management System</h3><p>Responsive donor registration and real-time blood inventory tracking portal.</p></div>
+      <div class="card project" data-cat="web"><h3>Music App Clone</h3><p>Interactive audio player interface with playlist controls and dynamic progress bar.</p></div>
+      <div class="card project" data-cat="web"><h3>Racing Car Game</h3><p>Browser-based arcade racing game powered by smooth CSS animations and JS event loops.</p></div>
+      <div class="card project" data-cat="uav"><h3>Console Cricket Game</h3><p>C++ match simulation engine with randomized ball-by-ball commentary and scorecards.</p></div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <h2>Experience & Education</h2>
+    <div class="timeline">
+      <div class="card"><h3>Technical Consultant — IndiFlo Private Limited</h3><span>June 2026 – Present</span><p>Customizing QGroundControl, cross-platform releases, and Jetson/ROS 2 UAV autonomy.</p></div>
+      <div class="card"><h3>Representative - Operations — Concentrix Daksh Pvt. Ltd.</h3><span>May 2025 – Nov 2025</span><p>Managed international and domestic operational workflows under strict SLA/KPI targets.</p></div>
+      <div class="card"><h3>Electronics Supervisor — Network Deck Private Limited</h3><span>June 2024 – May 2025</span><p>Supervised CCTV surveillance and RFID infrastructure installations across CCL sites.</p></div>
+      <div class="card"><h3>B.Tech in ECE — Aliah University, Kolkata</h3><span>2020 – 2024 • CGPA: 7.93/10</span><p>Graduated in Electronics and Communication Engineering.</p></div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>Contact: tasneemtp7445@gmail.com | +91 6204812257 | linkedin.com/in/tasneemraza03</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
